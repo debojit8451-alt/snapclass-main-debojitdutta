@@ -28,9 +28,14 @@ def style_background_dashboard():
 
     st.markdown("""
         <style>
-                .stApp{
-                    background: #E0E3FF !important;
-                } 
+            .stApp {
+                background: linear-gradient(
+                    135deg,
+                    #0F172A 0%,
+                    #312E81 50%,
+                    #4338CA 100%
+                ) !important;
+            }
         </style>
                 """
             , unsafe_allow_html=True)
