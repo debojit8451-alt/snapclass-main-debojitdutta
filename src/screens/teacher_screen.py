@@ -108,7 +108,9 @@ def teacher_dashboard():
 
 def teacher_tab_take_attendance():
     teacher_id = st.session_state.teacher_data['teacher_id']
-    st.header('Take AI Attendance')
+    st.markdown(
+        """<h2 class="dashboard-heading">Take AI Attendance</h2>""",
+        unsafe_allow_html=True)
 
 
     if 'attendance_images' not in st.session_state:
@@ -214,7 +216,9 @@ def teacher_tab_manage_subjects():
     teacher_id = st.session_state.teacher_data['teacher_id']
     col1, col2 = st.columns(2)
     with col1:
-        st.header('Manage Subjects', width='stretch')
+        st.markdown(
+            """<h2 class="dashboard-heading">Manage Subjects</h2>""",
+            unsafe_allow_html=True)
 
     with col2:
         if st.button('Create New Subject', width='stretch'):
@@ -247,7 +251,9 @@ def teacher_tab_manage_subjects():
 
 
 def teacher_tab_attendance_records():
-    st.header('Attendance Records')
+    st.markdown(
+        """<h2 class="dashboard-heading">Attendance Records</h2>""",
+         unsafe_allow_html=True)
 
     teacher_id = st.session_state.teacher_data['teacher_id']
 
