@@ -17,7 +17,7 @@ bcrypt
 segno
 pillow
 
-
+opencv-python-headless
 
 librosa
 resemblyzer

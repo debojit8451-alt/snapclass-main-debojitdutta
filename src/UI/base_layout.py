@@ -68,6 +68,41 @@ def style_background_dashboard():
                     #4338CA 100%
                 ) !important;
             }
+            
+            
+
+            .st-key-qr_panel [data-testid="stExpander"] details {
+                border: 1px solid #ffffff40 !important;
+                border-radius: 12px !important;
+                overflow: hidden !important;
+            }
+
+            .st-key-qr_panel [data-testid="stExpander"] summary {
+                background: linear-gradient(
+                    135deg,
+                    #5856D6,
+                    #C83786
+                ) !important;
+
+                color: white !important;
+                padding: 14px 18px !important;
+                border-radius: 12px !important;
+            }
+
+            
+
+            .st-key-qr_panel summary p {
+                color: white !important;
+                font-weight: 600 !important;
+                font-size: 1rem !important;
+            }
+
+            
+
+            .st-key-qr_panel summary:hover {
+                filter: brightness(1.12);
+                transition: all 0.3s ease;
+            }
         </style>
                 """
             , unsafe_allow_html=True)
@@ -160,7 +195,7 @@ def style_base_layout():
                 }
             }
 
-            /* Primary buttons */
+            
 
             button {
                 border-radius: 1.5rem !important;
@@ -171,19 +206,19 @@ def style_base_layout():
                 transition: transform 0.25s ease-in-out !important;
             }
 
-            /* Secondary buttons */
+            
 
             button[kind="secondary"] {
                 background-color: #EB459E !important;
             }
 
-            /* Tertiary buttons */
+            
 
             button[kind="tertiary"] {
                 background-color: black !important;
             }
 
-            /* Button hover animation */
+            
 
             button:hover {
                 transform: scale(1.05);

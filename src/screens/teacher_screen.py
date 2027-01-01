@@ -234,8 +234,8 @@ def teacher_tab_manage_subjects():
                 ("🕰️", "Classes", sub['total_classes']),
             ]
             def share_btn(subject=sub):
-                if st.button(f"Share Code: {subject['name']}", key=f"share_{subject['subject_id']}", icon=":material/share:"):
-                    share_subject_dialog(subject['name'], subject['subject_code'])
+                if st.button(f"Share Invitation: {subject['name']}", key=f"share_{subject['subject_id']}", icon=":material/share:"):
+                    share_subject_dialog(subject['name'], subject['invite_token'])
                 st.space()
 
             subject_card(
